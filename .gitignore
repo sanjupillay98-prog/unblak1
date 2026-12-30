@@ -17,3 +17,6 @@ backups/
 .env
 .env.*
 !.env.example
+
+# Copied from Run/public by restore-public.mjs
+Source/public/
