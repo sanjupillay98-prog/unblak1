@@ -1,0 +1,42 @@
+.officeCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:32px 20px;padding:40px 0 0;width:100%}.officeCards a{color:#f3f0e9;text-decoration:none;display:block;max-width:600px}.officeCards img{background:#111;display:block;aspect-ratio:4/5;object-fit:contain;width:100%;margin-bottom:15px;transition:filter .35s}.officeCards a:hover img{filter:brightness(1.12)}.officeCards p{display:flex;justify-content:space-between;gap:12px;font-size:14px}.officeCards span{font-variant-numeric:tabular-nums}.officeFooter{color:#dedbd4;border-top:1px solid #ffffff26;padding:44px 6vw 65px;background:#070707;white-space:pre-line;overflow-wrap:anywhere}.officeFooter details{padding:17px 0;border-bottom:1px solid #ffffff1f}.officeFooter summary{cursor:pointer}.officeFooter p{max-width:70ch;line-height:1.65;color:#c9c7c1;margin:15px 0}.officeFooter a{color:inherit}.officeBanner{display:block;padding:18px 5%;color:#eee9dd;background:#121110;text-align:center;font:14px/1.45 Arial,sans-serif;letter-spacing:.05em;overflow-wrap:anywhere}.officeHero .unblak-approved-horizon video{display:none!important}.officeHide{display:none!important}.earth-lockup h1,.officeBanner{overflow-wrap:anywhere}.officeTimer{font-variant-numeric:tabular-nums;font-size:clamp(14px,1.35vw,22px);letter-spacing:.04em}.officePreview{position:fixed;bottom:10px;left:10px;background:white;color:black;font:12px sans-serif;padding:8px 14px;z-index:1000}#drop:has(.officeCards){height:auto!important;display:block!important;overflow:visible!important}
+
+#drop .officeCards{grid-template-columns:repeat(3,minmax(0,1fr));gap:42px clamp(14px,2vw,32px);padding-top:clamp(26px,5vw,72px)}
+.dropCard{min-width:0;display:flex;flex-direction:column}
+.dropCard a{flex:1;width:100%;max-width:none}
+.dropCard img{background:radial-gradient(ellipse at 50% 44%,#333335,#161617 75%);border-radius:2px}
+.dropCard p{margin:0 0 18px;letter-spacing:.025em;line-height:1.45;flex-wrap:wrap}
+.dropCard p span:last-child{color:#cbc3b5}
+.dropSizes{display:flex;gap:5px;flex-wrap:wrap}
+.dropCard button,.storeIssue button{font:inherit;cursor:pointer;min-width:44px;min-height:44px;background:none;color:#eee;border:1px solid #ffffff36}
+.dropSizes button{font-size:12px;letter-spacing:.04em}
+.dropSizes button[aria-pressed=true],.dropBuy:not(:disabled):hover{background:#eee9df;color:#171717}
+.dropCard button:disabled{cursor:default;color:#aaa}
+.dropCard .dropBuy{width:100%;text-transform:uppercase;font-size:11px;letter-spacing:.18em;border-color:#ffffff70}
+.dropMessage{display:block;min-height:38px;padding:10px 0;color:#cbc3b5;font-size:12px;line-height:1.5}
+.dropCard :focus-visible,.storeIssue button:focus-visible{outline:2px solid #e2d7c2;outline-offset:3px}
+.storeIssue,.missingView{display:block;padding:20px;color:#eee6d9;background:#212122}
+.dropCard [hidden]{display:none!important}
+@media(max-width:900px){#drop .officeCards{grid-template-columns:repeat(2,minmax(0,1fr))}.officeCards p{font-size:14px}}
+@media(max-width:640px){#drop .officeCards{grid-template-columns:1fr}.officeTimer{font-size:13px;line-height:1.6}.dropCard img{aspect-ratio:1/1}.six-bag-total{padding-bottom:max(18px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.officeCards img{transition:none}}
+
+#drop .officeCards{align-items:stretch;gap:clamp(24px,3vw,56px) clamp(16px,1.6vw,32px)}
+#drop .dropCard{display:flex;flex-direction:column;border-top:1px solid #ffffff26;padding-top:18px;min-width:0}
+#drop .dropCard a{max-width:none;width:100%;margin-bottom:auto}
+#drop .dropCard p{line-height:1.55;flex-wrap:wrap;margin:16px 0;letter-spacing:.015em;overflow-wrap:anywhere}
+#drop .dropCard p span:last-child{color:#d6cdbc}
+#drop .dropCard .dropSizes{flex-wrap:wrap}
+#drop .dropSizes button:disabled{color:#928f89;text-decoration:line-through;border-color:#ffffff1c;cursor:not-allowed}
+#drop .dropBuy{min-height:49px;transition:color .2s,background-color .2s}
+#drop .dropBuy:enabled{color:#161514;background:#ede9df}
+#drop .dropBuy:enabled:hover{background:white}
+#drop .officeTimer{color:#e0d7c7;line-height:1.6;overflow-wrap:anywhere}
+#drop .officeTimer[hidden]{display:none!important}
+@media(max-width:640px){#drop .officeCards{row-gap:48px}#drop .dropCard img{max-height:58svh}#drop .officeTimer{letter-spacing:.02em}}
+@media(prefers-reduced-motion:reduce){#drop .dropBuy{transition:none}}
+
+.ubPreview #main>.six-discovery-section,.ubPreview #drop .officeCards{display:none!important}
+#ub81-origin,#hero-title,.earth-lockup p,#earth-museum-name,#collection-title,#ub7-conversation-title,.ub7-service-intro>p,.officeTimer{overflow-wrap:anywhere}
+#about>p,.officeFooter p{white-space:pre-line}
+#drop .officeTimer{font-variant-numeric:tabular-nums;text-wrap:balance}
+@media(max-width:650px){#drop .ub81-row{display:flex;flex-wrap:wrap;gap:18px}#drop .officeTimer{font-size:13px;line-height:1.6}}

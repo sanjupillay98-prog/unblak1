@@ -1,0 +1,12 @@
+import {expectedOrigin} from "../../origin";
+import {readAdminText} from "../bounded-text";
+import {orderAccess,orderEnv} from "../../../admin/orders/access";
+export const dynamic="force-dynamic";
+const DB=orderEnv.DB;
+const reply=(data:object,status=200)=>Response.json(data,{status,headers:{"Cache-Control":"private, no-store","Vary":"Cookie"}});
+async function state(){const r=await DB.prepare("SELECT r.*,o.status AS order_status,o.payment_status,o.total,a.username FROM order_service_requests r JOIN customer_orders o ON o.id=r.order_id JOIN customer_order_accounts l ON l.order_id=o.id JOIN customer_accounts a ON a.id=l.account_id ORDER BY CASE WHEN r.status IN ('requested','approved') THEN 0 ELSE 1 END,r.created_at DESC LIMIT 200").all();return {requests:r.results}}
+export async function GET(){if(await orderAccess()!=="owner")return reply({message:"Owner access required."},403);try{return reply(await state())}catch{return reply({message:"Requests unavailable."},503)}}
+export async function POST(req:Request){if(await orderAccess()!=="owner"||req.headers.get("origin")!==expectedOrigin(req)||req.headers.get("content-type")?.split(";")[0]!=="application/json")return reply({message:"Request not allowed."},403);try{const bounded = await readAdminText(req,3000);
+    if(bounded.ok===false)return reply({message:bounded.message},bounded.status);
+    const raw=bounded.value;
+    const d=JSON.parse(raw);if(!d||typeof d.id!=="string"||d.id.length>100||!Number.isSafeInteger(d.revision)||d.revision<0||typeof d.note!=="string"||d.note.length>500||!['reject','approve','cancel','receive','restock'].includes(d.action))return reply({message:"Invalid request."},422);const transitions:Record<string,[string,string,string|null,number]>={reject:['requested','rejected',null,0],approve:['requested','approved','return',0],cancel:['requested','completed','cancel',0],receive:['approved','completed','return',0],restock:['approved','completed','return',1]};const [from,to,kind,restock]=transitions[d.action];const r=await DB.prepare("UPDATE order_service_requests SET status=?,note=?,restocked=?,revision=revision+1,updated_at=CURRENT_TIMESTAMP WHERE order_id=? AND revision=? AND status=? AND (? IS NULL OR kind=?)").bind(to,d.note.trim(),restock,d.id,d.revision,from,kind,kind).run();if(!r.meta.changes)return reply({message:"Request changed. Refresh first."},409);return reply(await state())}catch{return reply({message:"Action failed. Check order eligibility, inventory and request status before retrying."},409)}}

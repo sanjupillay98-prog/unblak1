@@ -1,0 +1,3 @@
+// Spreadsheet formula injection defense: all textual cells are quoted and formula-like strings neutralized.
+export function csvText(rows:(string|number)[][]){return "\ufeff"+rows.map(row=>row.map(value=>{if(typeof value==="number"&&Number.isFinite(value))return String(value);let s=String(value);if(/^[\s\u0000-\u001f]*[=+@-]|^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}).join(",")).join("\r\n")+"\r\n"}
+export function downloadText(name:string,content:string,type="text/plain;charset=utf-8"){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}

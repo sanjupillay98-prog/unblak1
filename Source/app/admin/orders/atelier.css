@@ -1,0 +1,11 @@
+.ub-admin .signature{color:#edeae3;background:#090909;padding:clamp(12px,2vw,32px);border:1px solid #262625;border-radius:2px;color-scheme:dark}
+.ub-admin .signature>nav{display:flex;overflow-x:auto;gap:clamp(12px,3vw,44px);border-bottom:1px solid #292927;scrollbar-width:thin}
+.ub-admin .signature>nav button{background:none;border:0;border-bottom:1px solid transparent;border-radius:0;white-space:nowrap;padding:16px 0;color:#aba9a4;font:500 14px/1.35 Arial,sans-serif}
+.ub-admin .signature>nav button[aria-pressed=true]{border-color:#c6ad88;color:#fff}
+.ub-admin .signature .sig-title h1{font:400 clamp(27px,3vw,46px)/1.1 Georgia,serif;letter-spacing:-.032em;color:#faf6ed}
+.ub-admin .signature .sig-title small{color:#c9b592;letter-spacing:.17em;font-size:10px}
+.ub-admin .signature .ctl-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(156px,100%),1fr));gap:1px;background:#262624}
+.ub-admin .signature .ctl-kpi,.ub-admin .signature .ctl-panel{background:#101010;border-radius:0;border:1px solid #262624;color:#efece6}
+.ub-admin .signature .ctl-kpi strong{font-variant-numeric:tabular-nums;color:#eee6d8}
+.ub-admin .signature :focus-visible{outline:2px solid #d6bd94;outline-offset:-2px}
+@media(max-width:600px){.ub-admin .signature>nav:not(.subnav){justify-content:space-between;gap:5px}.ub-admin .signature>nav button{font-size:12px}.ub-admin .signature .ctl-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ub-admin .signature .ctl-kpi{min-width:0;overflow-wrap:anywhere;padding:12px}}

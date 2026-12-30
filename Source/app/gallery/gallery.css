@@ -1,0 +1,7 @@
+.ub-cm .spinMode{border:1px solid #ab9470;padding:12px 17px;color:#ead6b0;font-size:13px}
+.ub-cm-photo img{pointer-events:none;user-select:none}
+.ub-cm-header{background:linear-gradient(#070604d9,transparent)}
+.ub-cm-hud{background:linear-gradient(transparent,#070604db)}
+.ub-cm-canvas canvas{touch-action:none;display:block}
+.ub-cm .ub-cm-dialog{background:#161514;color:#f4eee4}
+.ub-cm .ub-cm-index button:hover{background:#332d25}

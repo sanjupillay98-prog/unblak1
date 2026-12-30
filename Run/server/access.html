@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Owner sign-in · UNBLAK</title><link rel="stylesheet" href="/office/main.css"><script defer src="/office/login.js"></script></head>
+<body class="login"><main class="card"><div class="brand">UNBLAK</div><p class="eyebrow">Business Manager</p><h1>Owner sign-in</h1><p id="reason" role="alert"></p>
+<form action="/api/admin/login" method="post"><input hidden name="username" value="owner" autocomplete="username">
+<label>Password<input id="preview-password" required type="password" name="password" autocomplete="current-password"></label>
+<label>Authenticator code, if enabled<input name="otp" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" placeholder="6 digits"></label>
+<button class="primary">Sign in</button></form><p>First visit on Windows? Use the startup password in CMD. Once you set a password in Security, use it for future visits.</p><a href="/">Return to store</a></main></body></html>

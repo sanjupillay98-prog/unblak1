@@ -1,0 +1,41 @@
+.six-site #museum.earth-portal{
+ position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;
+ min-height:85svh;background:linear-gradient(180deg,#020203f0 0%,#0405074a 38%,#03040580 62%,#020203e6 100%);
+ scroll-margin-top:var(--head82,76px);padding:clamp(64px,11vh,154px) 0;
+}
+.six-site .earth-portal .earth-museum-link{
+ color:#f1f1ed;display:flex;flex-direction:column;align-items:center;text-decoration:none;
+ gap:clamp(24px,4.7svh,66px);width:100%;padding:5vh 2vw;
+}
+.six-site .earth-portal .earth-museum-link:focus-visible{outline:1px solid #ddd;outline-offset:-6px}
+.six-site .earth-portal .earth-museum-index,.six-site .earth-portal .earth-museum-invite{
+ font:400 clamp(10px,1.05vw,14px)/1.5 var(--body);letter-spacing:.22em;text-transform:uppercase;
+}
+.six-site .earth-portal .earth-museum-index{font-size:11px;color:#c0c1c6}
+.six-site .earth-portal h2#earth-museum-name{
+ text-shadow:0 2px 25px #0009;margin:0;padding:0 0 0 .12em;
+ font:400 min(6.55vw,128px)/1.12 "Times New Roman",Times,serif;letter-spacing:.12em;color:#f1f1ed;
+}
+.six-site .earth-portal .earth-museum-invite{
+ display:inline-flex;align-items:center;gap:20px;padding:0 2px 8px;border-bottom:1px solid #e0e2ea99;
+}
+.six-site .earth-museum-invite>span{font:400 24px/1 Arial,sans-serif;transition:transform .4s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .six-site .earth-museum-link:hover .earth-museum-invite>span{transform:translateX(6px)}
+}
+@media(max-width:720px){
+ .six-site .earth-portal h2#earth-museum-name{font-size:10.3vw;max-width:9em;line-height:1.18}
+}
+
+.six-site #drop .ub81-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+.release-note{margin-left:auto;text-align:right;display:grid;gap:10px}
+.release-note span{font:500 10px/1.6 system-ui;text-transform:uppercase;letter-spacing:.17em;color:#ccc}
+.release-note time{font:normal clamp(24px,3vw,44px)/1.1 Georgia,serif;color:#f0ece5;letter-spacing:-.03em}
+.earth-museum-link:hover #earth-museum-name{text-shadow:0 0 30px #ffffff66}
+
+/* Render only the live countdown in the existing release note. */
+.six-site .release-note .catalogue-countdown{display:grid;grid-template-columns:repeat(4,minmax(2.35em,auto));justify-content:end;gap:clamp(10px,1.65vw,24px);font-variant-numeric:tabular-nums;letter-spacing:normal}
+.six-site .release-note .countdown-unit{display:grid;gap:7px;text-align:center;letter-spacing:0}
+.six-site .release-note .countdown-unit b{font:400 clamp(25px,3vw,44px)/1.05 Georgia,serif;color:#f0ece5}
+.six-site .release-note .countdown-unit small{font:500 8px/1.3 system-ui;letter-spacing:.13em;color:#bcb9b2;text-transform:uppercase}
+@media(max-width:520px){.six-site .release-note .catalogue-countdown{gap:12px;grid-template-columns:repeat(4,minmax(2.35em,auto))}.six-site .release-note .countdown-unit b{font-size:28px}}

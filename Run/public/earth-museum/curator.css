@@ -1,0 +1,38 @@
+#tourStart,#tourAgain,#detailLinks button,#savedList button,#roomMap button,#tourRail button{pointer-events:auto;cursor:pointer;min-height:44px;font:500 12px/1.45 Earth,Arial,sans-serif;letter-spacing:.045em;color:#e6dac5}
+#entry #tourStart{display:block;margin:6px auto 0;letter-spacing:.17em;text-transform:uppercase;font-size:10px;padding-inline:18px}
+#tourRail{position:fixed;bottom:max(76px,10vh);left:50%;transform:translateX(-50%);width:min(460px,90vw);background:linear-gradient(118deg,#141412f7,#0a0908ed);border:1px solid #dfc69b4d;box-shadow:0 12px 54px #0007;z-index:8;padding:12px 24px 3px;color:#fff;pointer-events:auto}
+#tourRail #tourEnd{font-size:23px;position:absolute;right:5px;top:3px;min-width:44px}
+#tourRail #tourStop{text-align:left;display:block;font-family:Georgia,serif;font-size:clamp(16px,2vw,22px);padding-right:30px;max-width:100%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#tourRail div{display:flex;justify-content:space-between;border-top:1px solid #ffffff21}
+#tourRail p{font:13px/1.55 Earth,Arial,sans-serif;color:#c6c1b8;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:4px 0 12px}
+#tourRail button:disabled,#roomMap button:disabled{opacity:.38;cursor:default}
+#detailLinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}#detailLinks button,#tourAgain,#roomMap button,#savedList button{border:1px solid #dfc69b4d;padding:9px 14px}
+#savedList,#roomMap{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#savedList:before{content:"Saved on this device";grid-column:1/-1;color:#e6dac5}
+#roomMap button{font-size:11px;overflow-wrap:anywhere;text-align:left}
+#index summary{cursor:pointer;color:#dfd3bd;padding:14px 0;font-size:14px}
+#index details{margin:10px 0;border-block:1px solid #ffffff24}
+#tourRail[hidden],#tourStart[hidden],#tourAgain[hidden],#savedList[hidden]{display:none!important}
+#entry .welcome{top:58%}#entry #heading{overflow-wrap:anywhere}#detail #story{white-space:pre-line;overflow-wrap:anywhere}
+@media(max-height:570px){#entry .welcome{top:42%}#tourRail{bottom:54px;left:auto;right:18px;transform:none;width:min(320px,48vw)}#tourRail p{display:none}}
+@media(max-width:530px){#tourRail{bottom:68px;padding:5px 14px}#tourRail p{-webkit-line-clamp:2;font-size:12px}#entry .welcome{top:54%}#visit .tools{gap:10px}}
+@media(prefers-reduced-motion:reduce){#room,#entry,#detail *{transition:none!important;animation:none!important}}
+
+#specs p{font:13px/1.55 Earth,Arial,sans-serif;color:#ddd4c6;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0}
+#tourRail #tourStop{text-decoration:underline;text-underline-offset:5px;text-decoration-color:#c6b29185}
+
+#amount[hidden],#collect[hidden],#rate[hidden],#bagLink[hidden]{display:none!important}
+#detail button:focus-visible,#tourRail button:focus-visible,#walkbar button:focus-visible{outline:2px solid #e6dac5;outline-offset:3px}
+#pan{overscroll-behavior:contain}
+@media(max-width:600px){#backphoto,#nextphoto,#detail .close,#loupe .close{min-height:44px;min-width:44px}#guideLine{max-width:95vw;text-wrap:balance}}
+
+#middle{display:flex;align-items:center;gap:6px;max-width:74vw}
+#guideLine{margin:0;white-space:normal;text-wrap:balance}
+#dismissGuide{pointer-events:auto;font:19px Arial;width:38px;height:40px;justify-content:center;opacity:.8}
+.moved #dismissGuide,#guideLine[hidden]+#dismissGuide{display:none}
+#roomMap [disabled]{opacity:.62}
+#tourRail #tourStop{width:100%;padding-right:42px}
+@media(max-width:600px){#middle{bottom:max(26px,env(safe-area-inset-bottom));width:69vw;justify-content:center}#guideLine{max-width:54vw;font-size:11px;line-height:1.5}#tourRail{bottom:72px}}
+@media(max-height:520px) and (orientation:landscape){#dismissGuide{display:none}}
+
+#enlarge{touch-action:none}#reset{touch-action:manipulation}

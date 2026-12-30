@@ -1,0 +1,4 @@
+"use client";
+import {useEffect,useState} from "react";
+type Release={title:string;body:string;release_at:number};
+export function ReleaseAnnouncement(){const [release,setRelease]=useState<Release|null>(null);useEffect(()=>{let active=true;async function load(){try{const r=await fetch("/api/releases",{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json() as {release:Release|null};if(active)setRelease(d.release)}catch{if(active)setRelease(null)}}void load();const timer=setInterval(load,60000);return()=>{active=false;clearInterval(timer)}},[]);return release?<section className="six-section six-release" aria-label="Release announcement"><p className="six-kicker">UNBLAK / RELEASE NOTES</p><h2>{release.title}</h2><p>{release.body}</p><a className="six-outline" href="#drop">Explore collection</a></section>:null}

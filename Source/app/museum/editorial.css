@@ -1,0 +1,41 @@
+/* V7.7 — photo-led exhibition. Approved photos only. No simulated rooms or continuous floating. */
+.six-site .museum-open .ub72-arrival{gap:clamp(24px,5vw,80px);padding-block:clamp(36px,5vw,86px) clamp(28px,4vw,56px);}
+.museum-open .ub77-arrival-photo{margin:0;aspect-ratio:5/4;animation:none;background:#111;border:0;}
+.museum-open .ub77-arrival-photo img{width:100%;height:100%;object-fit:cover;object-position:center 49%;display:block;}
+.museum-open .ub77-arrival-photo::after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,#000c);pointer-events:none;}
+.museum-open .ub72-architecture-mark{z-index:1;color:#fff;font-size:10px;gap:12px;flex-wrap:wrap;}
+.museum-open .ub72-directory-label{background:#080808;padding:12px 0;}
+.museum-open .ub72-room-nav{gap:clamp(10px,1.8vw,26px);}
+.museum-open .ub72-room-nav .ub72-room-link{background:#0c0c0c;border:0;box-shadow:none;overflow:hidden;}
+.museum-open .ub72-room-art{aspect-ratio:4/5;background:#171717!important;border:0;filter:none!important;}
+.museum-open .ub72-room-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform:none;}
+.museum-open .ub72-room-copy{padding:16px 4px 20px;gap:7px;min-height:100px;}
+.museum-open .ub72-room-copy strong{font-size:clamp(16px,1.7vw,25px);letter-spacing:-.025em;}
+.museum-open .ub72-room-arrow{background:#090909e0;width:36px;height:36px;display:grid;place-items:center;top:8px;right:8px;}
+@media(hover:hover){.museum-open .ub72-room-nav .ub72-room-link:hover{background:#151515;outline:1px solid #888;outline-offset:3px;}}
+.museum-open .museum-stage{overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#303030 0,#191919 48%,#0d0d0d 85%);}
+.museum-open .museum-stage img,.museum-open .museum-stage .orbit-spin{animation:none!important;translate:none!important;transform:none!important;transition:none!important;}
+.museum-open .museum-stage::before{display:none;}
+.museum-open .museum-stage[data-cutout=true] img{padding:6%;filter:drop-shadow(0 12px 13px #0009);}
+.museum-open .museum-caption{padding-top:16px;text-align:left;text-shadow:none;}
+.museum-open .museum-caption>p:not(.six-kicker){max-width:none;margin-inline:0;}
+.museum-open .museum-floats{row-gap:clamp(26px,4vw,64px);}
+.museum-open .ub77-angle{margin-top:14px;border-top:1px solid #ffffff38;}
+.museum-open .ub77-angle>button{width:100%;display:flex;justify-content:space-between;align-items:center;min-height:48px;gap:10px;background:#0d0d0d;border:0;color:#e0e0e0;text-align:left;font:inherit;font-size:12px;padding:8px 12px;cursor:pointer;}
+.museum-open .ub77-angle>div:not([hidden]){background:#111;padding:10px;}
+.museum-open .ub77-angle .orbit-spin-detail{margin:0;padding:0;}
+.museum-open .ub77-angle .orbit-spin-image{height:240px;}
+.museum-open .museum-studies article>a{height:auto;aspect-ratio:4/3;background:#111;}
+.museum-open .museum-studies article>a img{object-fit:cover;}
+.museum-open .ub72-study{background:#0f0f0f;border:1px solid #ffffff25;}
+.museum-open .ub77-study-number{padding:24px 20px 18px;border-bottom:1px solid #ffffff25;display:grid;gap:14px;background:#151515;}
+.museum-open .ub77-study-number span{font-size:10px;letter-spacing:.16em;color:#bcbcbc;}
+.museum-open .ub77-study-number strong{font-size:clamp(38px,5vw,70px);font-weight:400;line-height:1.05;letter-spacing:-.05em;}
+.museum-open .ub72-study-copy{padding:22px 20px;}
+.museum-open .ub77-public-image{background:#111;border:0;overflow:hidden;}
+.museum-open .ub77-public-image::before,.museum-open .ub77-public-image::after{display:none;}
+.museum-open .ub77-public-image img{display:block;width:100%;height:100%;object-fit:cover;}
+.museum-open .ub77-public-image>span{position:absolute;bottom:0;left:0;right:0;padding:12px;background:#090909dd;color:#ddd;font-size:10px;letter-spacing:.08em;}
+.museum-open .ub72-artefact{background:#111;border-color:#ffffff35;}
+.museum-open .museum-heading,.museum-open .museum-group-heading,.museum-open .museum-interaction-guide,.museum-open .six-museum-note{color:#e3e3e3;text-shadow:0 1px 6px #000;}
+@media(max-width:600px){.museum-open .ub72-room-nav{gap:12px;}.museum-open .ub72-room-art{aspect-ratio:4/5;}.museum-open .ub72-room-copy{min-height:94px;padding-inline:3px;}.museum-open .ub72-room-copy>span:last-child{font-size:11px;}.museum-open .ub72-room-arrow{width:30px;height:30px;}.museum-open .ub77-arrival-photo{aspect-ratio:5/4;}.museum-open .museum-caption{text-align:left;}}

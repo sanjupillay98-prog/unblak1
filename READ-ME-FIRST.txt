@@ -1,0 +1,41 @@
+UNBLAK    /    LAUNCH FINAL V3                              PRIVATE PREVIEW
+MADE ON EARTH
+
+WINDOWS  /  KEEP YOUR CURRENT COPY
+
+1   Stop the previous preview with Ctrl+C. Keep its folder and ZIP.
+    Extract all of this ZIP into a NEW short path such as D:\UNBLAK-LAUNCH-V3.
+    Keep Run and Source together. Use Node.js 24. No npm install is needed
+    for the ready-to-run preview. Verify-Private.cmd checks the clean release.
+
+2   To bring across your existing private records, do this BEFORE first start.
+    Drag the old Run\data\atelier-demo.sqlite file onto the NEW
+    Migrate-Private.cmd. Check for "Copied into new installation".
+    See MIGRATION.md for backups, a command-line alternative and rollback.
+    Skip this step for an independent preview with fresh test stock.
+
+3   Double-click Start-Private.cmd in the new folder. Keep the window open.
+    Website     http://127.0.0.1:3030/
+    Owner       http://127.0.0.1:3030/admin
+
+    Use your personal password if you migrated it. Otherwise use the
+    startup password shown in the window, then set your own in Security.
+    Open Museum > Visitor access for the active visitor code.
+    For a separate visitor test, use a private browser window on this PC.
+
+4   Check VOID, The Drop, the catalogue notice and the Museum. Select the guided
+    visit and use Return walk at the far end. Drag to look in all directions.
+    Use the on-screen arrows, WASD or double-click/tap the floor to walk.
+    Use + / - or pinch to zoom. See LAUNCH-FINAL-NOTES.md. In the owner dashboard, try a
+    draft, preview it, then publish to this local copy. Stop with Ctrl+C.
+
+Fictional orders only. No live payment, delivery or public hosting.
+Keep credentials, databases and backup files private. Share only the clean ZIP.
+A warning about Node's SQLite module can appear during startup.
+If port 3030 is busy, stop the old preview before starting the new one.
+
+OWNER-GUIDE.md     Visitor controls, invitations, orders, stock and content
+MIGRATION.md       Copy, inspect, recover and roll back
+CHECKLIST.md       Coverage and remaining hands-on checks
+SOURCE.md          Rebuild the editable application and repeat tests
+HOSTINGER.md       Optional private Linux VPS staging plan

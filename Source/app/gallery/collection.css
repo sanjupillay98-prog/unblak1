@@ -1,0 +1,60 @@
+.house{--paper:#faf6ec;--edge:clamp(20px,4.5vw,96px);background:#100e0c;color:var(--paper);position:relative;height:100dvh;min-height:420px;isolation:isolate;overflow:hidden;font:14px/1.4 Space,Arial,sans-serif}
+.house a,.house button{color:inherit;background:none;padding:0;border:none;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:14px;font:inherit}
+.house a:hover,.house button:hover{color:#e4bd8a}
+.house header,.house footer,.house .plate,.house nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2.5vw,48px)}
+.house header,.house footer{position:absolute;inset:0 0 auto;z-index:2;padding:clamp(10px,3vh,42px) var(--edge);background:linear-gradient(#080604b8,transparent)}
+.house footer{inset:auto 0 0;background:linear-gradient(transparent,#080605ba);min-height:80px}
+.house .houseLogo{font:bold clamp(19px,2vw,32px)/1 Arial,sans-serif;letter-spacing:-.055em}
+.house small{font:11px/1.45 Space,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase}
+.house .arrival,.house .salon,.arrival>img,.house .wall,.house .arrival:after{position:absolute;inset:0;width:100%;height:100%}
+.house .arrival>img{object-fit:cover;object-position:56% 60%}
+.house .arrival:after{content:"";background:linear-gradient(90deg,#090704ba,transparent 55%),linear-gradient(transparent 47%,#09070466)}
+.house .arrival article{position:absolute;z-index:1;left:var(--edge);bottom:18%;animation:unveil .85s ease-out}
+.house .arrival h1,.house .study h2,.house .mount h1,.house .registry button:not(.ink){font:400 min(7vw,12vh)/.97 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:2.6vh 0;text-transform:none}
+.house .arrival em{font-weight:400}
+.house .ink{border-bottom:1px solid currentColor;gap:28px}
+.house .wall{background:linear-gradient(transparent 55%,#0c08045c 75%,#050402ab),url(/exhibition/wall.webp) center/100% 100%}
+.house .mount{position:absolute;inset:12% 0 11%;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:unveil .62s ease-out}
+.house .mount a:first-child{display:block;min-height:0;border:5px solid #181512;padding:clamp(6px,1.1vmin,16px);background:#25211c;box-shadow:0 0 0 1px #8b7552,0 3px 6px #100a05ee,8px 20px 25px #160c0399,inset 0 0 0 1px #92764e;transition:transform .5s}
+.house .mount a:first-child:hover{transform:scale(1.018)}
+.house .mount img{display:block;max-width:69vw;max-height:49dvh;width:auto;height:auto}
+.house .mount h1{font-size:clamp(23px,min(4vw,5.4vh),76px);margin:4vh 0 .5vh;letter-spacing:.01em;text-shadow:0 2px 10px #1b0d06}
+.house dialog{width:100%;height:100dvh;max-width:none;max-height:none;border:0;color:inherit;background:#100f0e;margin:0;padding:0;overscroll-behavior:contain}
+.house dialog[open]{animation:unveil .35s ease-out}
+.house dialog header{position:sticky;background:#100f0efa;border-bottom:1px solid #ffffff21}
+.house .registry{max-width:1120px;margin:3vh auto;padding:0 var(--edge) 10vh}
+.house .registry button:not(.ink){display:grid;grid-template-columns:5% 12% 1fr auto;text-align:left;width:100%;border-bottom:1px solid #ffffff30;margin:0;padding:1.5vh 0;letter-spacing:0;font-size:clamp(17px,2.7vw,40px)}
+.house .registry img{height:8vh;width:100%;object-fit:contain}
+.house .registry span{font:18px Arial}
+.house .study{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:7vw;padding:5vh var(--edge)}
+.house .lens{height:64dvh;overflow:auto;background:#1b1a18}
+.house .lens button{display:flex;justify-content:center;width:100%;height:100%;cursor:zoom-in}
+.house .lens img{width:100%;height:100%;object-fit:contain;user-select:none}
+.house .enlarged button{width:200%;height:200%;cursor:zoom-out}
+.house .plate{justify-content:center;padding-top:8px}
+.house .plate button{min-width:44px;justify-content:center}
+.house .study h2{font-size:clamp(34px,4.2vw,86px);letter-spacing:-.025em}
+.house .study p{color:#d2cabe;max-width:46ch;line-height:1.7;font-size:16px;margin:16px 0}
+.house details{border-top:1px solid #fff3;padding:14px 0}
+.house summary{cursor:pointer}
+.house .study .ink{margin:8px 24px 20px 0}
+@keyframes unveil{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-aspect-ratio:1/1){
+.house .arrival:after{background:linear-gradient(transparent 35%,#08060477 54%,#080604e0 82%)}
+.house .arrival>img{height:75%;object-position:56% center;mask-image:linear-gradient(black 70%,transparent)}
+.house .arrival article{bottom:13%}
+.house .arrival h1{font-size:min(14vw,8vh)}
+.house .wall{background-size:cover}
+.house .mount img{max-width:80vw;max-height:47dvh}
+.house .mount h1{font-size:7vw}
+}
+@media(max-width:760px){
+.house .study{grid-template-columns:100%;gap:24px;padding-top:18px}
+.house .lens{height:45dvh}
+.house small{font-size:10px}
+.house .registry button:not(.ink){gap:12px}
+.house .registry .ink{margin-top:20px}
+}
+@media(max-height:550px){.house .mount img{max-height:35dvh}.house .mount h1{margin-top:12px}.house .arrival h1{font-size:10vh}}
+@media(prefers-reduced-motion:reduce){.house *{animation:none!important;transition:none!important}}
+.house .registry h2{font:400 clamp(28px,4vw,56px)/1 Georgia,serif;margin-bottom:12px}.house .registry p{color:#cabca9;margin-bottom:28px}

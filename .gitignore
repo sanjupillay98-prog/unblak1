@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+.next/
+Run/.next/
+
+# Private runtime data, databases and backups
+data/
+Run/data/
+*.sqlite
+*.sqlite-*
+*.db
+backups/
+*.backup
+
+# Credentials
+.env
+.env.*
+!.env.example

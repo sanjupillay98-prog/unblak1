@@ -1,0 +1,20 @@
+[Unit]
+Description=UNBLAK verified private snapshot
+
+[Service]
+Type=oneshot
+User=unblak
+Group=unblak
+WorkingDirectory=/opt/unblak/current
+Environment=UNBLAK_DB_PATH=/var/lib/unblak/preview.sqlite
+Environment=UNBLAK_BACKUP_DIR=/var/lib/unblak-snapshots
+Environment=UNBLAK_KEEP=0
+StateDirectory=unblak-snapshots
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/usr/bin/node deploy/snapshot.mjs
+PrivateTmp=true
+PrivateNetwork=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true

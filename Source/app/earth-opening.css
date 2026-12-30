@@ -1,0 +1,203 @@
+/* V8.2. The existing StoreShell owns the single fixed Horizon film. */
+.six-site:has(.earth-hero)>.unblak-approved-horizon :is(img,video) {
+  object-fit:cover;object-position:65% 50%;height:100%;width:100%;
+}
+.six-site:has(.earth-hero)>.unblak-approved-horizon::after {background:none}
+.six-site:has(.earth-hero)>.six-header {
+  background:linear-gradient(#020203ed,#0202038c);border:0;backdrop-filter:blur(10px);
+}
+.six-site:has(.earth-hero)>.six-header .six-wordmark {
+  font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:21px;letter-spacing:-.045em;font-weight:700;
+}
+.six-site:has(.earth-hero)>.six-header .six-wordmark span {font-size:6.5px;letter-spacing:.23em}
+.six-site .earth-hero,.six-site .earth-void{
+  --edge:clamp(24px,7.7vw,144px);color:#f7f7f6;position:relative;
+  min-height:calc(100vh - var(--head82,76px));min-height:calc(100svh - var(--head82,76px));
+  display:grid;align-items:center;scroll-margin-top:0;isolation:isolate;
+}
+.earth-hero {padding:0 var(--edge);background:linear-gradient(180deg,transparent 81%,#0005)}
+.earth-lockup {width:fit-content;max-width:100%;text-align:center;position:relative;top:calc(-.52 * var(--head82,76px))}
+.six-site .earth-hero .earth-lockup h1 {
+  font:700 min(10vw,184px)/.98 Arial,Helvetica,sans-serif;letter-spacing:-.049em;
+  margin:0 .065em 0 0;transform:scaleX(1.035);color:#f7f7f5;
+}
+.earth-lockup p {
+  font:400 min(1.37vw,25px)/1.4 var(--body);letter-spacing:.49em;
+  color:#dddfe1;margin:.62em 0 0;padding-left:.49em;
+}
+.earth-cue{position:absolute;left:calc(50% - 24px);bottom:3.4svh;height:clamp(50px,8svh,94px);width:48px}
+.earth-line {
+  position:absolute;bottom:1.3svh;left:50%;width:1px;height:clamp(30px,6svh,72px);
+  background:linear-gradient(transparent 0%,#e7e7e796 75%,#fff);
+}
+.earth-line::after {
+  position:absolute;content:"";bottom:1px;left:-3px;width:6px;height:6px;
+  border-right:1px solid #fff;border-bottom:1px solid #fff;transform:rotate(45deg);
+}
+.six-site .earth-void {
+  padding:clamp(48px,8svh,110px) var(--edge);
+  background:linear-gradient(#0005,#0008 45%,#0008 80%,#0007);
+}
+.earth-void-inner {
+  display:grid;grid-template-columns:47% 48%;gap:5%;position:relative;align-items:center;
+}
+.earth-copy{position:relative;z-index:1}
+.six-site .earth-copy h2 {
+  font:700 min(12vw,208px)/.92 Arial,Helvetica,sans-serif;letter-spacing:-.056em;
+  margin:0 0 0 -.04em;color:#f6f6f4;
+}
+.six-site .earth-copy h2 span {
+  display:block;font:700 clamp(14px,1.48vw,25px)/1.2 var(--body);letter-spacing:.27em;
+  margin:0 0 .67em .36em;
+}
+.six-site .earth-copy p,.six-site .earth-desc {
+  font:400 clamp(15px,1.21vw,19px)/1.65 var(--body);
+  color:#cccfd3;margin:clamp(20px,3.5vh,38px) 0 0;max-width:38ch;text-wrap:pretty;
+}
+.earth-void button {appearance:none;padding:0;border:0;border-radius:0;background:none;color:inherit}
+.six-site .earth-void .earth-reveal {
+  width:fit-content;display:inline-flex;align-items:center;justify-content:space-between;
+  gap:36px;font:700 12px/1.5 var(--body);letter-spacing:.12em;text-transform:uppercase;
+  margin-top:clamp(15px,3.2vh,32px);min-height:46px;color:#f1f1f1;border-bottom:1px solid #ffffff85;
+}
+.earth-reveal svg{width:18px;height:18px}
+.earth-portrait {min-width:0;display:grid;place-items:center;position:relative;touch-action:pan-y pinch-zoom}
+.earth-can {
+  width:min(100%,62svh);display:block;position:relative;aspect-ratio:1;
+  isolation:isolate;cursor:pointer;touch-action:pan-y pinch-zoom;
+}
+.earth-can:has(.earth-trim)::before {
+  content:"";position:absolute;inset:-9% -4%;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 55% 58% at 51% 53%,#aeb9c353 12%,#8694a12a 52%,transparent 82%);
+}
+.earth-can:has(.earth-trim)::after {
+  content:"";position:absolute;bottom:1%;left:10%;width:80%;height:6%;z-index:-1;
+  background:radial-gradient(ellipse,#acb5ba52,transparent 68%);
+}
+.earth-can img,.earth-zoom img{display:block;width:100%;height:100%;object-fit:contain}
+.earth-can .earth-trim{clip-path:url(#earth-void-front)}
+.earth-can img:not(.earth-trim){max-height:60svh}
+.earth-circle,.earth-dialog .earth-x {
+  border-radius:50%;color:#fff;border:1px solid #ffffff52;background:#0c0c0c75;
+  height:44px;width:44px;position:absolute;display:grid;place-items:center;right:16px;bottom:16px;
+}
+.earth-can .earth-circle{right:0;bottom:5%}
+.six-site .earth-can:focus-visible{outline:0}
+.six-site .earth-can:focus-visible .earth-circle {outline:2px solid #fff;outline-offset:4px}
+.earth-slides {display:flex;gap:8px;align-items:center;justify-content:center;margin:12px 0 0}
+.earth-slides span{font-size:12px;letter-spacing:.12em;min-width:52px;text-align:center}
+.earth-slides button{width:44px;height:44px;display:grid;place-items:center}
+html:has(dialog.earth-dialog[open]) {overflow:hidden}
+.six-site dialog.earth-dialog {
+  position:fixed;inset:0;margin:auto;box-sizing:border-box;padding:0;width:min(92vw,1110px);
+  max-width:none;max-height:92vh;max-height:92dvh;height:fit-content;
+  background:#0c0d0f;color:#f8f8f7;overflow:auto;overscroll-behavior:contain;
+  border:1px solid #ffffff26;border-radius:0;
+}
+.earth-dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}
+.earth-sheet {display:grid;grid-template-columns:53% 47%;align-items:center;position:relative}
+.earth-dialog .earth-x {top:16px;bottom:auto;z-index:3;cursor:pointer;background:#0d0e10c9}
+.earth-dialog .earth-x:focus-visible {outline-offset:-4px}
+.earth-viewer{min-width:0;align-self:stretch;display:grid;align-content:center;position:relative;background:#c8c5c5}
+.earth-viewer .earth-slides{background:#0a0a0acc;position:absolute;bottom:16px;left:16px}
+.six-site .earth-zoom {
+  display:block;cursor:zoom-in;position:relative;overflow:hidden;
+  width:100%;aspect-ratio:1;max-height:88dvh;touch-action:pan-y pinch-zoom;
+}
+.earth-zoom img {transform-origin:var(--at,50% 50%)}
+.earth-zoom[data-zoom=true]{cursor:zoom-out}
+.earth-zoom[data-zoom=true] img {transform:scale(1.90)}
+.earth-zoom .earth-circle{background:#0c0c0ce0}
+.earth-zoom:focus-visible {outline-offset:-4px}
+.earth-info {padding:72px clamp(28px,4vw,68px) 48px}
+.earth-info h3{margin:0;font:700 clamp(26px,3.2vw,48px)/1.05 Arial,Helvetica,sans-serif;letter-spacing:-.037em}
+.earth-info .earth-price{font:400 20px/1.35 var(--body);margin:13px 0 0}
+.six-site .earth-info .earth-desc{font-size:15px;line-height:1.6;color:#cacaca;margin:23px 0}
+.earth-choose{border-top:1px solid #ffffff26;padding-top:20px}
+.earth-choose p{margin:0 0 14px;text-transform:uppercase;letter-spacing:.17em;font:700 11px/1.4 var(--body)}
+.earth-sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.six-site .earth-sizes button{font:400 14px/1 var(--body);min-height:46px;border:1px solid #ffffff45}
+.earth-sizes button[aria-pressed=true]{background:#f4f3ef;color:#111}
+.earth-note{font:400 13px/1.5 var(--body);color:#b6b7bb;margin:24px 0 0}
+@media(hover:hover){
+  .earth-void .earth-reveal:hover svg{transform:translate(2px,-2px)}
+  .earth-void .earth-can:hover .earth-circle,.earth-void .earth-x:hover{color:#080808;background:#fff}
+  .earth-sizes button:hover{border-color:#fff}
+}
+@media(min-width:761px) and (max-aspect-ratio:6/5) {
+  .six-site:has(.earth-hero)>.unblak-approved-horizon :is(img,video){object-position:73% center}
+  .earth-lockup{top:9svh}
+}
+@media(max-width:760px) {
+  .six-site:has(.earth-hero)>.unblak-approved-horizon :is(img,video){
+    height:68svh;object-position:89% center;mask-image:linear-gradient(transparent,#000 16%,#000 72%,transparent);
+  }
+  .six-site .earth-hero {align-items:end;justify-items:center;padding-bottom:21svh}
+  .earth-lockup{top:0}
+  .six-site .earth-hero .earth-lockup h1{font-size:min(19.6vw,132px)}
+  .earth-lockup p{font-size:clamp(10px,2.9vw,16px)}
+  .six-site .earth-void{padding-block:46px 70px;padding-inline:7vw}
+  .earth-void-inner {grid-template-columns:1fr;gap:clamp(20px,4svh,45px)}
+  .earth-portrait{grid-row:1}
+  .earth-can{width:min(86vw,43svh)}
+  .earth-can .earth-circle{bottom:3%}
+  .earth-copy{text-align:center}
+  .six-site .earth-copy h2{font-size:clamp(60px,19vw,108px)}
+  .six-site .earth-copy h2 span{font-size:13px;padding-right:.3em}
+  .six-site .earth-copy p{margin:16px auto 0;font-size:15px;line-height:1.5}
+  .six-site .earth-void .earth-reveal{margin-top:14px}
+  .six-site dialog.earth-dialog{width:min(100vw,540px);max-height:100dvh;border:0}
+  .earth-sheet{grid-template-columns:1fr}
+  .earth-dialog .earth-x{top:10px;right:10px}
+  .earth-viewer{justify-items:center;background:#0c0d0f}
+  .six-site .earth-zoom{height:min(100vw,45svh);width:min(100vw,45svh)}
+  .earth-info{padding:24px 6vw 30px}
+  .earth-info .earth-price{font-size:18px;margin-top:6px}
+  .six-site .earth-info .earth-desc{font-size:14px;line-height:1.5;margin:14px 0}
+  .earth-choose{padding-top:14px}
+  .earth-note{margin-top:16px}
+}
+@media(max-width:760px) and (orientation:landscape){
+  .six-site .earth-hero{align-items:center;justify-items:start;padding-block:40px 88px}
+  .six-site .earth-hero .earth-lockup h1{font-size:10.5vw}
+  .earth-lockup p{font-size:1.46vw}
+  .six-site:has(.earth-hero)>.unblak-approved-horizon :is(img,video){height:100svh;object-position:68% center;mask-image:none}
+  .earth-can{width:62svh}
+}
+@media(prefers-reduced-motion:no-preference){
+  .earth-lockup{animation:earth-arrive .85s ease-out both}
+  .earth-sheet{animation:earth-arrive .24s ease-out both}
+  .earth-circle,.earth-x,.earth-reveal svg{transition:color .2s,background-color .2s,transform .25s}
+  .earth-zoom img{transition:transform .25s cubic-bezier(.25,.7,.3,1)}
+  @keyframes earth-arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(prefers-reduced-motion:reduce){html:has(.earth-hero){scroll-behavior:auto}}
+
+.six-site .void-feedback{display:inline-flex;align-items:center;min-height:44px;font-size:14px;text-decoration:underline;text-underline-offset:5px;color:#d2be99}
+.six-site .earth-sizes button{border-radius:3px;transition:background-color .15s,color .15s}
+.six-site .earth-info .earth-reveal{justify-content:center;width:100%;min-height:50px;background:#eeeae0;color:#121212;border:0;margin-top:10px;cursor:pointer}
+.six-site .earth-info .earth-reveal:disabled{background:#292929;color:#bbb;cursor:default}
+.six-site :is(button,a,select):focus-visible{outline:2px solid #dcbd8b;outline-offset:4px}
+#drop.ub81-list{min-height:auto;padding-block:clamp(52px,8vw,116px);border-block:1px solid #ffffff24}
+#drop .ub81-row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin:0}
+#drop .six-kicker{line-height:1.65;color:#bfb7aa;font-size:12px;letter-spacing:.1em}
+.six-bag-lines .six-link{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:540px){.six-site .earth-info{padding-bottom:calc(24px + env(safe-area-inset-bottom))}.six-site .earth-sizes{gap:4px}.six-site .earth-sizes button{padding-inline:2px}.six-site .earth-dialog{overscroll-behavior:contain}#drop .ub81-row{align-items:flex-start;flex-direction:column;gap:8px}}
+
+/* Keep the size controls and action aligned as the selection changes. */
+.six-site .earth-info .earth-price,.six-site .earth-sizes button{font-variant-numeric:tabular-nums}
+.six-site .earth-info .earth-desc{max-width:41ch;text-wrap:pretty}
+.six-site .earth-info .earth-note{min-height:1.5em;margin:14px 0 0;line-height:1.5;color:#cdc5b8}
+.six-site .earth-info .earth-reveal{font:500 13px/1.35 var(--body);letter-spacing:.08em;padding:15px 12px}
+.six-site .earth-info .void-feedback{margin-top:6px;font-size:13px;color:#c6b99f;text-decoration-thickness:1px}
+.six-site .earth-sizes button[aria-pressed=true]{color:#131210;background:#f0ece3;border-color:#f0ece3}
+.six-site #drop .six-kicker{text-transform:none;letter-spacing:.025em;font-size:clamp(14px,1vw,16px)}
+@media(hover:hover){.six-site .earth-info .earth-reveal:enabled:hover{background:#fff}.six-site .earth-info .void-feedback:hover{color:#fff}}
+@media(prefers-reduced-motion:reduce){.six-site .earth-sizes button{transition:none}}
+
+.earth-sizes button:disabled{opacity:.48;text-decoration:line-through;cursor:not-allowed}
+.earth-sizes button:focus-visible,.earth-dialog button:focus-visible,.earth-museum-link:focus-visible{outline:2px solid #d5c5a7;outline-offset:4px}
+.earth-dialog .earth-reveal,.earth-dialog .earth-sizes button{min-height:44px}
+.earth-dialog .earth-desc{line-height:1.65;text-wrap:pretty}
+#drop .catalogue-countdown{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.earth-hero *,.earth-dialog *,.earth-portal *{animation:none!important;transition:none!important}}

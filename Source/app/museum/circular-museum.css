@@ -1,0 +1,157 @@
+.ub-cm {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  color: #ededef;
+  background: #050609;
+  font-family: Arial, sans-serif;
+  color-scheme: dark;
+}
+.ub-cm *, .ub-cm *::before, .ub-cm *::after { box-sizing: border-box; }
+.ub-cm button, .ub-cm a { color: inherit; font: inherit; }
+.ub-cm button { border: 0; background: none; cursor: pointer; }
+.ub-cm button:disabled { cursor: default; opacity: .4; }
+.ub-cm a { text-decoration: none; }
+.ub-cm button:focus-visible, .ub-cm a:focus-visible { outline: 2px solid #cbdcf7; outline-offset: 4px; }
+.ub-cm-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: max(22px, env(safe-area-inset-top)) clamp(18px, 4vw, 66px) 18px;
+  background: linear-gradient(#050609b5, transparent);
+}
+.ub-cm-brand { display: flex; flex-direction: column; gap: 3px; font-size: 24px !important; font-weight: 700 !important; letter-spacing: .1em; line-height: 1; }
+.ub-cm-brand small { font-size: 8px; font-weight: 400; letter-spacing: .25em; }
+.ub-cm-header nav, .ub-cm-hud, .ub-cm-photo-nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 30px); }
+.ub-cm-header nav a, .ub-cm-header nav button, .ub-cm-hud > button,
+.ub-cm-fallback button, .ub-cm-welcome button {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+.ub-cm-entry { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 36%, #11151e 0%, #06070b 42%, #020305 75%); }
+.ub-cm-aperture {
+  position: absolute;
+  left: 50%;
+  top: 37%;
+  width: min(110svh, 94vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+}
+.ub-cm-aperture img {
+  position: absolute;
+  width: 200%;
+  max-width: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-74.5%, -46.4%);
+  mask-image: radial-gradient(ellipse 30% 50% at 74.5% 46.4%, #000 25%, transparent 89%);
+  pointer-events: none;
+}
+.ub-cm-aperture svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #d4e1f088; stroke-width: .16; stroke-dasharray: .55 3; pointer-events: none; }
+.ub-cm-aperture .ub-cm-target, .ub-cm-aperture .ub-cm-star {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px solid #d6d8df88;
+  pointer-events: none;
+}
+.ub-cm-target { left: 50%; top: 50%; width: 38px; height: 38px; }
+.ub-cm-target i, .ub-cm-star i { display: block; width: 4px; height: 4px; border-radius: 50%; background: #fff; }
+.ub-cm-star { width: 52px; height: 52px; border-color: #fff4 !important; background: #aac7ff0c; }
+.ub-cm-star i { width: 10px; height: 10px; box-shadow: 0 0 7px 1px white, 0 0 27px 7px #cadfff, 0 0 65px 18px #b3d3ff5e; }
+.ub-cm-welcome { position: absolute; top: 64%; left: 0; right: 0; text-align: center; }
+.ub-cm-welcome p, .ub-cm-entry-foot, .ub-cm-kicker { font-size: 10px; text-transform: uppercase; letter-spacing: .2em; color: #b2b8c3; }
+.ub-cm-welcome h1 { margin: 9px 12px 24px; font: 400 clamp(34px, 5.5vw, 88px)/1.06 Georgia, serif; letter-spacing: .09em; }
+.ub-cm-welcome button { padding: 8px 2px; border-bottom: 1px solid #a8b4c6; }
+.ub-cm-welcome button span { margin-left: 12px; font-size: 18px; }
+.ub-cm-welcome small { display: block; margin: 14px 12px 0; color: #a5a7ad; font-size: 12px; }
+.ub-cm-entry-foot { position: absolute; bottom: max(24px, env(safe-area-inset-bottom)); left: clamp(18px, 4vw, 66px); right: clamp(18px, 4vw, 66px); display: flex; justify-content: space-between; }
+.ub-cm-canvas { position: absolute; inset: 0; }
+.ub-cm-canvas canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.ub-cm-canvas canvas:active { cursor: grabbing; }
+.ub-cm-hud {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 2;
+  justify-content: space-between;
+  padding: 38px clamp(18px, 4vw, 66px) max(20px, env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, #050609c7);
+  pointer-events: none;
+}
+.ub-cm-hud button { pointer-events: auto; }
+.ub-cm-hud > button, .ub-cm-fallback button {
+  padding: 12px 14px;
+  border: 1px solid #b5c2d16b;
+  background: #0c10189c;
+}
+.ub-cm-movement { display: grid; justify-items: center; gap: 9px; font-size: 11px; color: #d0d5de; }
+.ub-cm-movement > div { display: flex; gap: 5px; }
+.ub-cm-movement button { width: 36px; height: 36px; border: 1px solid #b5c2d16b; background: #0c10189c; font-size: 18px; touch-action: none; }
+.ub-cm-fallback { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; background: #090b12; }
+.ub-cm-fallback h1, .ub-cm-dialog h2 { font: 400 clamp(28px, 4vw, 58px)/1.05 Georgia, serif; margin: 0; }
+.ub-cm-dialog {
+  position: fixed;
+  max-width: min(840px, calc(100vw - 28px));
+  max-height: calc(100svh - 28px);
+  width: 100%;
+  margin: auto;
+  padding: clamp(18px, 3vw, 40px);
+  border: 1px solid #424957;
+  color: #ededef;
+  background: #10131a;
+  overflow: auto;
+}
+.ub-cm-dialog::backdrop { background: #020307bc; }
+.ub-cm-dialog-head, .ub-cm-photo-nav { display: flex; align-items: center; justify-content: space-between; }
+.ub-cm-dialog-head { margin-bottom: 18px; color: #b7c0ce; font-size: 10px; text-transform: uppercase; letter-spacing: .16em; }
+.ub-cm-dialog-head button { font-size: 28px; line-height: 1; min-width: 36px; min-height: 36px; }
+.ub-cm-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 20px; margin-top: 22px; }
+.ub-cm-index button { display: flex; gap: 12px; align-items: center; padding: 12px 0; text-align: left; border-bottom: 1px solid #363c48; }
+.ub-cm-index button span { font-size: 11px; color: #aab4c5; }
+.ub-cm-index button strong { flex: 1; font-size: 13px; font-weight: 500; }
+.ub-cm-guide { display: grid; grid-template-columns: 90px 1fr; gap: 14px; line-height: 1.5; }
+.ub-cm-guide dt { color: #e1e8f2; font-weight: 600; }
+.ub-cm-guide dd { margin: 0; color: #b9c0cc; }
+.ub-cm-detail-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(18px, 3vw, 36px); }
+.ub-cm-photo { min-width: 0; }
+.ub-cm-photo > button { width: 100%; display: grid; place-items: center; background: #080a0e; min-height: 220px; max-height: 55vh; overflow: auto; padding: 0; }
+.ub-cm-photo img { display: block; width: 100%; max-height: 55vh; object-fit: contain; }
+.ub-cm-photo.zoom > button { display: block; }
+.ub-cm-photo.zoom img { width: 200%; max-width: none; max-height: none; }
+.ub-cm-photo-nav { padding-top: 8px; font-size: 12px; color: #b8c1cf; }
+.ub-cm-photo-nav button { font-size: 21px; padding: 4px 12px; }
+.ub-cm-detail-grid article { line-height: 1.55; color: #c6cbd4; }
+.ub-cm-detail-grid h2 { color: #f0f0f1; font-size: clamp(28px, 3vw, 46px); }
+.ub-cm-detail-grid details { padding: 8px 0; border-top: 1px solid #363c48; }
+.ub-cm-detail-grid summary { cursor: pointer; }
+.ub-cm-detail-grid a { display: inline-block; margin-top: 14px; border-bottom: 1px solid #aab4c5; }
+@media (max-width: 650px) {
+  .ub-cm-brand { font-size: 19px !important; }
+  .ub-cm-header { padding-top: max(15px, env(safe-area-inset-top)); }
+  .ub-cm-header nav { gap: 10px; }
+  .ub-cm-header nav a, .ub-cm-header nav button { font-size: 9px; letter-spacing: .09em; }
+  .ub-cm-aperture { top: 36%; width: min(116vw, 67svh); }
+  .ub-cm-welcome { top: 57%; }
+  .ub-cm-entry-foot { font-size: 8px; }
+  .ub-cm-hud { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 30px 12px max(14px, env(safe-area-inset-bottom)); }
+  .ub-cm-movement { grid-column: 1 / -1; grid-row: 1; }
+  .ub-cm-hud > button { min-height: 42px; }
+  .ub-cm-hud > button { font-size: 8px; letter-spacing: .05em; padding: 9px 6px; }
+  .ub-cm-movement > span { display: none; }
+  .ub-cm-movement button { width: 44px; height: 44px; }
+  .ub-cm-dialog-head { position: sticky; top: -18px; z-index: 1; background: #10131a; }
+  .ub-cm-index, .ub-cm-detail-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ub-cm * { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

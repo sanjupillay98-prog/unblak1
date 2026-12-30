@@ -1,0 +1,32 @@
+[Unit]
+Description=UNBLAK private rehearsal
+After=network.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=exec
+User=unblak
+Group=unblak
+WorkingDirectory=/opt/unblak/current
+Environment=PORT=3030
+Environment=UNBLAK_DB_PATH=/var/lib/unblak/preview.sqlite
+LoadCredential=owner:/etc/unblak/owner
+StateDirectory=unblak
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/usr/bin/node deploy/start.mjs
+ExecStartPost=/usr/bin/node deploy/health.mjs --wait
+Restart=on-failure
+RestartSec=8
+TimeoutStartSec=60
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

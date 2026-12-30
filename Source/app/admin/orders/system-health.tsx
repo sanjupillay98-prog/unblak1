@@ -1,0 +1,7 @@
+import {orderAccess,orderEnv} from "./access";
+export async function SystemHealth(){
+ if(await orderAccess()!=="owner")return null;
+ let database=false,security=false;let sessions=0;
+ try{database=!!(await orderEnv.DB.prepare("SELECT 1 AS ok").first());const r=await orderEnv.DB.prepare("SELECT COUNT(*) AS n FROM local_admin_sessions WHERE expires_at>?").bind(Date.now()).first<{n:number}>();sessions=r?.n??0;await orderEnv.DB.prepare("SELECT attempts FROM local_admin_login_limit WHERE id=1").first();security=true;}catch{}
+ return <section className="ub-panel"><h2>System health &amp; recovery</h2><p>Private local environment · status at page load</p><p>Database read: {database?"Available":"Unavailable"}</p><p>Admin security schema: {security?"Available":"Unavailable"}</p><p>Active local admin sessions: {security?String(sessions):"Unknown"}</p><h3>Offline database backup</h3><p>Stop the local server before copying or restoring the database. Backups contain private customer information; keep them off public storage. This page does not monitor uptime or prove a backup exists.</p><p><code>node scripts/v6-recovery.cjs backup --offline</code></p><p><code>node scripts/v6-recovery.cjs verify BACKUP_ID</code></p><p>Replace BACKUP_ID with the ID printed by the backup command. Restoration requires a separate explicit confirmation and invalidates restored admin and customer sessions.</p></section>
+}

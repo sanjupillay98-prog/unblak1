@@ -1,0 +1,46 @@
+/* Owner workspace only. No storefront selectors. */
+.ub-admin {--accent:#eae8e1;--panel:#131313;--line:#333;--muted:#aaa;color-scheme:dark}
+.ub-admin .ub-top h1,.ub-admin .ctl-panel h2{font-family:Display,Impact,sans-serif;letter-spacing:.025em;text-transform:uppercase;font-weight:400;line-height:1.1}
+.ub-admin .ub-top h1{font-size:clamp(32px,4vw,54px)}
+.ub-admin .ub-sidebar,.ub-admin .ub-top{background:#111;border-color:#343434;border-radius:0!important}
+.ub-admin .ub-link{border-radius:0!important;min-height:44px}
+.ub-admin .ub-content{overflow-x:visible;min-width:0}
+.ctl-stack{display:grid;gap:18px}.ctl-notice,.ctl-note{font-size:13px;color:#b8b8b8;line-height:1.6}.ctl-notice{border:1px solid #444;padding:12px 16px;background:#171717}.ctl-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ctl-kpi{display:grid;gap:10px;padding:20px;border:1px solid #353535;background:#141414;min-width:0}.ctl-kpi:hover{border-color:#aaa}.ctl-kpi span{font-size:13px;color:#c4c4c4}.ctl-kpi strong{font-size:clamp(22px,3vw,35px);font-weight:500;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.ctl-kpi small{font-size:11px;color:#aaa}.ctl-panel{background:#131313;border:1px solid #343434;padding:clamp(16px,2.5vw,28px);min-width:0}.ctl-panel h2{font-size:clamp(26px,3vw,40px)!important;margin:0 0 12px}.ctl-heading{display:flex;justify-content:space-between;gap:16px;align-items:start;flex-wrap:wrap;margin-bottom:18px}.ctl-heading a,.ctl-panel>a,.ctl-quick a{font-size:13px;text-decoration:underline;text-underline-offset:4px}.ctl-chart{height:135px;display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px;align-items:end;border-bottom:1px solid #777}.ctl-chart>div{height:100%;display:flex;align-items:end;background:#1d1d1d}.ctl-chart span{display:block;width:100%;background:#d3d0c7}.ctl-chart-label{display:flex;justify-content:space-between;font-size:11px;color:#aaa;margin:8px 0 15px}.ctl-panel details{margin-bottom:14px}.ctl-panel summary{cursor:pointer;font-size:13px;min-height:32px}.ctl-table{overflow:auto;max-width:100%;margin:12px 0}.ctl-table table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}.ctl-table th,.ctl-table td{border-bottom:1px solid #393939;padding:12px 10px;vertical-align:top}.ctl-table th{color:#aaa;font-size:11px;text-transform:uppercase;letter-spacing:.05em}.ctl-table td{overflow-wrap:anywhere}.ctl-risk{color:#f4c68d}.ctl-ref{max-width:24ch}.ctl-quick{display:flex;flex-wrap:wrap;gap:12px}.ctl-quick a{border:1px solid #444;padding:14px}.ub-admin .six-cms{border-radius:0}
+@media(max-width:1050px){.ctl-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.ctl-kpis{grid-template-columns:1fr}.ctl-chart{gap:2px}.ctl-table table{min-width:480px}}
+
+.six-registry-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.six-registry>p{color:#bbb;line-height:1.6;margin:15px 0}.six-registry h3{margin:24px 0 12px}.six-registry-form{display:grid;gap:16px;max-width:700px}.six-registry-form label{display:grid;gap:8px}.six-registry-form input:not([type=checkbox]),.six-registry-form textarea,.six-registry-form select{width:100%;padding:12px;color:#eee;background:#171717;border:1px solid #555}.six-registry-form .six-registry-check{display:flex;align-items:center;gap:12px}.six-registry-record{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding:18px;border:1px solid #333;margin:12px 0;overflow-wrap:anywhere}.six-registry-record div{flex:1;min-width:180px}.six-registry-record p{margin:8px 0}
+
+.ub-admin .ub-menu .collector-entry{padding:14px 16px;background:#eadfc9;color:#181612;border-radius:5px;min-height:48px;white-space:nowrap;font-weight:600}
+.ub-admin .ub-menu .collector-entry:hover{background:#fff4db;color:#111}
+.ub-admin :is(input,select,button,.ub-link):focus-visible{outline:2px solid #c6a675;outline-offset:3px}
+.ub-admin .ub-menu .ub-link{min-height:44px;display:flex;align-items:center}
+.ub-admin .orders-card{border-radius:10px}
+@media(max-width:640px){.ub-admin .ub-menu{overflow-x:auto;scroll-padding:12px}.ub-admin .ub-link{flex-shrink:0}.ub-admin input,.ub-admin select{font-size:16px}}
+main.ub-admin.orders-page{width:min(1160px,92%);margin:auto;padding:0 0 80px;color:#edeae2;font:15px/1.5 system-ui,sans-serif;--line:#33342f;--accent:#e4cfaa}
+.ub-admin .orders-mast{margin:0;padding:22px 0;border-bottom:1px solid #383833;display:flex;justify-content:space-between;align-items:center}
+.ub-admin .orders-mast .wordmark{font:750 20px system-ui;letter-spacing:.09em}
+.ub-admin .orders-mast button,.signature>nav button,.signature .sig-title button{background:none;border:none;color:#babbb6;padding:10px 14px;min-height:44px;cursor:pointer;font:500 14px system-ui;letter-spacing:0;text-transform:none}
+.signature>nav,.sig-title{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.signature>nav{margin:12px 0 22px;border-bottom:1px solid #30312e;padding-bottom:12px}
+.signature>nav button[aria-pressed=true],.signature>nav button:hover,.signature .sig-title button:hover,.ub-admin .orders-mast button:hover{background:#eae5d9;color:#171814;border-radius:4px}
+.signature .sig-title button,.ub-admin .orders-mast button{border:1px solid #44453f;border-radius:4px}
+.sig-title{justify-content:space-between;margin:38px 0 24px}
+.sig-title small{font:500 10px system-ui;letter-spacing:.18em;color:#cfb991}
+.signature .sig-title h1,.ub-admin .orders-login h1{font:400 clamp(32px,4.5vw,58px)/1.1 Georgia,serif;letter-spacing:-.035em;text-transform:none;margin:9px 0}
+.signature .ub-content{min-width:0;overflow-x:auto;margin-top:24px}
+.signature .ctl-stack .ctl-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.signature .ctl-kpi,.signature .ctl-panel{background:#141513;border:1px solid #343531;border-radius:6px!important;padding:20px}
+.signature .ctl-kpi strong,.signature .ctl-panel h2{font:400 26px Georgia,serif;letter-spacing:0;text-transform:none}
+.signature .ctl-notice{color:#c0beb5;background:none;padding:0;border:none}
+.ub-admin .orders-login{max-width:560px;margin:8vh auto;display:block}
+@media(max-width:680px){.signature .ctl-stack .ctl-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.signature>nav button{font-size:13px;padding:8px}.signature .ctl-kpi{padding:12px;overflow-wrap:anywhere}.sig-title{margin:18px 0}.signature .sig-title button{min-height:40px;padding:6px 10px}}
+
+.signature .ub-content h2{font:400 clamp(24px,3vw,33px)/1.15 Georgia,serif;text-transform:none;letter-spacing:-.02em}
+.signature .ub-content :is(input,select,textarea){max-width:100%;border-color:#41413c;border-radius:4px}
+.ub-admin .orders-login>img{display:none}
+@media(max-width:680px){.signature>nav:first-child{display:grid;grid-template-columns:repeat(5,1fr);gap:0}.signature>nav:first-child button{font-size:clamp(10px,3.15vw,13px);padding:5px 2px;min-width:0}.signature .sig-title h1{font-size:clamp(25px,7.6vw,35px)}.sig-title small{font-size:9px;letter-spacing:.1em}.signature .subnav{gap:3px}.signature .subnav button{font-size:12px;padding:5px 7px}}
+
+.signature:has(#signature-desk:not([hidden])) .ctl-kpis,.signature:has(#signature-desk:not([hidden])) .ctl-quick{display:none}
+.signature>nav button[aria-pressed=true]{background:#eed5ac;color:#191714;border-radius:5px}
+.signature .sig-title small{color:#a0ddcc;letter-spacing:.12em}
+.signature .sig-title h1{font-size:clamp(32px,4vw,48px)}

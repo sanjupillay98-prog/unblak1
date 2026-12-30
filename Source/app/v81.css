@@ -1,0 +1,72 @@
+/* Display changes are local to the catalogue, product detail and admin. */
+.six-site .ub81-link {display:inline-flex;align-items:center;gap:36px;min-height:46px;margin-top:32px;border-bottom:1px solid #b5b5b0;color:#f1f0eb;font:700 12px var(--body);text-transform:uppercase;letter-spacing:.13em}
+.six-site .ub81-link span {font:20px var(--body)}
+.six-site .ub81-row {display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:22px}
+.six-site .ub81-row .ub-timeless-title{margin:0;line-height:.98;text-transform:uppercase;font:400 clamp(42px,5vw,79px)/1 var(--display);letter-spacing:.01em}
+.six-site .ub81-switch,.ub81-detail-nav {display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.six-site .ub81-switch button,.six-site .ub81-detail-nav button,.six-site .ub81-still{border:0;background:none;cursor:pointer;color:#bbbcb8;font:700 12px var(--body);letter-spacing:.045em;padding:10px 0;min-height:44px;border-bottom:1px solid transparent}
+.six-site .ub81-switch button[aria-pressed=true],.six-site .ub81-detail-nav button[aria-pressed=true]{color:#fff;border-color:#fff}
+.six-site .ub81-switch span {color:#b3b3af;font-size:10px;vertical-align:super}
+.six-site #drop.ub81-list[data-view=drop] .six-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,36px)}
+.six-site #drop.ub81-list .six-product-image{background:#1c1c1c;aspect-ratio:4/5;overflow:hidden;position:relative}
+.six-site #drop.ub81-list .six-product-image img{width:100%;height:100%;object-fit:contain;display:block;filter:none;opacity:1}
+.six-site #drop.ub81-list .six-product-image img[src*="/v81/01-01"],.six-site #drop.ub81-list .six-product-image img[src*="/v81/02-01"],.six-site #drop.ub81-list .six-product-image img[src*="/v81/can-front"]{object-fit:cover}
+.six-site #drop.ub81-list .six-product-meta h3 {text-wrap:balance}
+.six-site .ub81-about{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;border-top:1px solid #373737}
+.six-site .ub81-about h2{font:400 clamp(42px,6vw,86px)/1 var(--display);margin:0}
+.six-site .ub81-about p{color:#c3c3bf;font:400 clamp(16px,1.45vw,22px)/1.6 var(--body);max-width:47ch;margin:0}
+.six-site .ub81-light{margin:18px 0;padding:8px 0 18px;border-block:1px solid #373737}
+.six-site .ub81-light summary{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:56px;font:400 30px/1 var(--display)}
+.six-site .ub81-light summary span{margin-left:auto;color:#c7c7c6;font:400 12px var(--body)}
+.ub81-light summary::after{content:'+'}.ub81-light[open] summary::after{content:'−'}
+.six-site .ub81-light p{font:400 14px/1.6 var(--body);color:#d5d5cf;margin:14px 0 0}
+.six-site .ub81-still {text-decoration:underline;text-underline-offset:4px}
+.ub81-lamp{position:relative;aspect-ratio:5/4;margin-top:16px;overflow:hidden;background:#151515;cursor:crosshair;touch-action:pan-y}
+.ub81-lamp img{display:block;width:100%;height:100%;object-fit:cover}
+.ub81-lamp[data-still=false] img{filter:brightness(1.4)}
+.ub81-lamp[data-still=false]::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--beam-x,50%) var(--beam-y,50%),transparent 13%,#0006 36%,#000b 80%);pointer-events:none}
+.six-site .v4-film-grid:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.six-site #drop,.six-site #about,.six-site #contact {scroll-margin-top:0}
+.orders-page .ub81-pager{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:16px 0}
+@media(max-width:760px){
+ .six-site #drop.ub81-list[data-view=drop] .six-products{grid-template-columns:1fr;gap:34px}
+ .six-site #drop.ub81-list[data-view=drop] .six-product-meta{display:flex;align-items:baseline;gap:12px}
+ .six-site #drop.ub81-list[data-view=drop] .six-product-meta span{margin:0}
+ .six-site #drop.ub81-list[data-view=drop] .six-product-image{max-height:67svh}
+ .six-site .ub81-about,.six-site .v4-film-grid:has(> :nth-child(2):last-child){grid-template-columns:1fr}
+ .six-site #drop,.six-site #about,.six-site #contact{scroll-margin-top:6px}
+ .six-site .ub81-detail-nav{gap:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .ub81-lamp[data-still=false] img{filter:none}
+ .ub81-lamp[data-still=false]::after,.ub81-light .ub81-still{display:none}
+}
+
+/* Keep product copy and the controls legible over the moving halo. */
+.six-site .six-piece .product-detail .detail-copy{background:linear-gradient(180deg,rgba(6,6,6,.84),rgba(6,6,6,.72) 80%,rgba(6,6,6,.34));padding:clamp(16px,2vw,32px);border:1px solid #ffffff20;align-self:start}
+.six-site .ub-home-polish #drop.ub81-list{background:linear-gradient(180deg,rgba(4,4,4,.65) 0,rgba(4,4,4,.55) 300px,rgba(4,4,4,.2))}
+.six-site #drop .ub81-switch button[aria-pressed=false]{color:#d2d2d0}
+.six-site .ub81-light{scroll-margin-top:6px}
+@media(max-width:600px){
+ .six-site .six-piece .product-detail .detail-copy{padding:18px 12px}
+ .six-site #drop.ub81-list[data-view=drop] .six-product-image{max-height:none;width:100%}
+ .six-site #drop.ub81-list[data-view=drop] .six-product-meta{flex-wrap:wrap}
+ .six-site .ub81-light summary{font-size:25px}
+ .six-site .ub81-light summary span{font-size:11px}
+}
+
+@media(max-width:760px){
+ .six-site .ub-home-polish #drop.ub81-list{padding-top:30px}
+ .six-site .ub81-list .ub-collection-toolbar{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+ .six-site .ub81-list .ub-collection-toolbar .six-search{grid-column:1 / -1;grid-row:2}
+ .six-site .ub81-list .ub-collection-toolbar .six-discovery>label{grid-column:2;grid-row:1;min-width:0}
+ .six-site .ub81-list .ub-collection-toolbar select{font-size:14px;padding-inline:8px}
+ .six-site .ub-home-polish .ub81-row{padding-bottom:16px;gap:8px 14px}
+ .six-site .ub81-switch{gap:16px}
+ .six-site .ub81-row .ub-timeless-title{font-size:clamp(30px,9vw,40px)}
+}
+
+.six-site .ub81-material{margin:0 0 24px}
+.six-site .ub81-material img{display:block;max-height:55svh;width:100%;object-fit:contain}
+.six-site .six-v5-hero .hero-copy .ub81-subline{max-width:42ch;line-height:1.5;text-wrap:balance;color:#dededb;margin:16px auto 0 0;font-size:clamp(14px,1.25vw,18px);overflow-wrap:anywhere}
+@media(max-width:1023px){.six-site .six-v5-hero .hero-copy .ub81-subline{margin-inline:auto}}

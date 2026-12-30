@@ -1,0 +1,67 @@
+{
+  "guest-list": {
+    "name": "POSTCARD",
+    "price": 125000,
+    "img": "/img/exhibition/01_POSTCARD_Front.png"
+  },
+  "deep-cover": {
+    "name": "DEEP COVER",
+    "price": 145000,
+    "img": "/img/exhibition/01_DEEP_COVER_Front.png"
+  },
+  "jorts": {
+    "name": "HEAVY TYPE",
+    "price": 140000,
+    "img": "/img/exhibition/01_HEAVY_TYPE_Front.png"
+  },
+  "socks": {
+    "name": "SOFT LANDING",
+    "price": 100000,
+    "img": "/img/exhibition/01_SOFT_LANDING_Front.png"
+  },
+  "tribe": {
+    "name": "WARLI CYPHER",
+    "price": 115000,
+    "img": "/img/phase6/tribe/tribe-artwork.webp"
+  },
+  "tracksuit-01": {
+    "name": "LOW PROFILE",
+    "price": 170000,
+    "img": "/img/exhibition/01_LOW_PROFILE_Front.png"
+  },
+  "blueprint": {
+    "name": "BLUEPRINT",
+    "price": 155000,
+    "img": "/img/exhibition/01_BLUEPRINT_Front.png"
+  },
+  "double-life": {
+    "name": "DOUBLE LIFE",
+    "price": 130000,
+    "img": "/img/exhibition/01_DOUBLE_LIFE_Front.png"
+  },
+  "fault-line": {
+    "name": "FAULT LINE",
+    "price": 175000,
+    "img": "/img/exhibition/01_FAULT_LINE_Front.png"
+  },
+  "freeform": {
+    "name": "FREEFORM",
+    "price": 120000,
+    "img": "/img/exhibition/01_FREEFORM_Front.png"
+  },
+  "negative-space": {
+    "name": "NEGATIVE SPACE",
+    "price": 135000,
+    "img": "/img/exhibition/01_NEGATIVE_SPACE_Front.png"
+  },
+  "polarity": {
+    "name": "POLARITY",
+    "price": 180000,
+    "img": "/img/exhibition/01_POLARITY_Front.png"
+  },
+  "wild-form": {
+    "name": "WILD FORM",
+    "price": 195000,
+    "img": "/img/exhibition/01_WILD_FORM_Front.png"
+  }
+}

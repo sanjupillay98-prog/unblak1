@@ -1,0 +1,7 @@
+.six-piece-info summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.six-piece-info summary:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+.detail-price[hidden]{display:none!important}
+#size-guide p{line-height:1.6;white-space:pre-wrap;font-variant-numeric:tabular-nums}
+.six-piece-info summary{justify-content:space-between;gap:14px}
+.six-piece-info summary::after{content:'+'}
+.six-piece-info[open] summary::after{content:'−'}

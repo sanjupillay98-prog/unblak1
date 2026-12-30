@@ -1,0 +1,47 @@
+/* First collection. Keep the original horizon and opening typography. */
+.firstCollection .orbitFilm{inset:0;position:absolute;width:100%;height:100%;object-fit:contain;pointer-events:none;opacity:0;background:#070707;mask-image:radial-gradient(ellipse 49% 66%,black 70%,transparent 100%)}
+.firstCollection .orbitFilm.playing{opacity:1}
+.firstCollection .earth-can:has(.playing)>img{opacity:0}
+.firstCollection .earth-can .earth-circle{z-index:2}
+.firstCollection .motionToggle{background:none;color:#ddd;border:0;border-bottom:1px solid #888;min-height:44px;font:11px Arial;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}
+.firstCollection #main>.six-discovery-section{display:none}
+.firstCollection #main #drop{background:#080808}
+.firstCollection #drop .dropCard img{object-fit:contain;background:#151515}
+.firstCollection .catalogueNotice{padding:clamp(58px,8vw,112px) 7vw;text-align:center;background:#0c0c0c;border-block:1px solid #ffffff22}
+.firstCollection .catalogueNotice h2{font:400 clamp(32px,4.5vw,76px)/1.12 Georgia,serif;letter-spacing:-.035em;color:#f3ede3;margin:0}
+.firstCollection .catalogueNotice p{font:15px/1.6 Arial;color:#c1bcb5;margin:18px auto 0}
+.firstCollection .six-site #museum.earth-portal{background-color:#15110d;background-image:linear-gradient(#09070477,#050403b0 55%,#060503d9),url('/earth-museum/collection.png');background-size:cover,400% 400%;background-position:center,100% 0;align-content:center;gap:36px;min-height:72svh;padding:9vh 5vw}
+.firstCollection #museum #earth-museum-name{color:#faf4e8;font:400 clamp(27px,5.6vw,98px)/1.2 Georgia,serif;text-shadow:0 4px 24px #000;letter-spacing:.07em;margin:0;max-width:90vw;text-wrap:balance}
+.gateLine{display:flex;width:min(80vw,340px);background:#03030377;border-bottom:1px solid #cebfa5;backdrop-filter:blur(8px)}
+.gateLine input,.gateLine button{color:#fff;background:none;border:0;border-radius:0;font:16px/1.5 Arial;padding:14px;min-width:0}
+.gateLine input{flex:1;letter-spacing:.07em}.gateLine input::placeholder{color:#e3ded7}
+.gateLine button{width:58px;cursor:pointer;font-size:23px}.gateLine :focus-visible{outline:2px solid #eee}
+body .six-account{padding-top:clamp(40px,9vh,130px)}
+body .six-account>h1,body .six-drawer-inner>header h2{font:400 clamp(36px,5vw,74px)/1.1 Georgia,serif;letter-spacing:-.045em;color:#f4efe7}
+body .six-account .six-account-form{background:linear-gradient(135deg,#191816f7,#090909fa);padding:clamp(18px,4vw,44px);border:1px solid #e9ddc332}
+body .six-account .six-account-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}
+body .six-account .six-account-tabs button{background:transparent;color:#bfb8ae;border:0;border-bottom:1px solid #555;padding:14px 4px;min-height:48px}
+body .six-account .six-account-tabs button[aria-pressed=true]{color:#fff;border-color:#fff}
+.six-site dialog.six-drawer:is([data-panel=bag],[data-panel=checkout]){color:#eeeae4;background:#0c0c0d;border:1px solid #393630}
+.six-site dialog.six-drawer::backdrop{background:#000b;backdrop-filter:blur(6px)}
+.six-site .six-drawer-inner>header{border-bottom:1px solid #ffffff21;padding-bottom:20px}
+.six-site .six-drawer-inner .six-kicker,.six-account>.six-kicker{color:#cebfa5;letter-spacing:.24em;font:11px/1.6 Arial}
+.six-site .six-drawer-inner :is(.six-bag-total,.six-checkout-order){background:linear-gradient(125deg,#1c1a18,#111);border:1px solid #ffffff21;border-radius:0;padding:clamp(16px,2vw,32px);font-variant-numeric:tabular-nums}
+.six-site .six-bag-item{border-bottom:1px solid #ffffff21;padding-block:24px}
+.six-site .six-bag-photo img{object-fit:contain;background:#171717}
+.six-site .six-bag-item .six-line-name{font:400 clamp(20px,2vw,29px)/1.2 Georgia,serif;letter-spacing:.01em}
+.six-site .six-drawer .six-summary-total{font-size:19px;border-top:1px solid #ffffff32;padding-top:18px}
+.six-site :is(.six-checkout,.six-account-form) input:not([type=checkbox],[type=radio]){border:1px solid #57534e;border-radius:0;background:#0a0a0a;color:#fff;font:16px Arial;padding:14px;min-height:48px;min-width:0;max-width:100%;box-sizing:border-box}
+.six-site :is(.six-account-form,.six-drawer) .six-cta{background:#eee8dc;color:#161513;border:0;border-radius:0;min-height:50px;letter-spacing:.075em}
+.six-site :is(.six-drawer,.six-account-form) :focus-visible{outline:2px solid #e2caa7;outline-offset:2px}
+@media(max-width:680px){.six-site .six-drawer :is(.six-checkout-layout,.six-bag-layout,.six-form-pair){grid-template-columns:minmax(0,1fr)}.six-site .six-drawer-inner>header h2{font-size:34px}.six-site .six-drawer-inner{padding-inline:18px}.six-site .six-checkout-order{position:static}.six-site .six-quantity button{min-height:44px}}
+
+/* The apparel tin has a full-width lid. Keep all three views uncropped. */
+.earth-void .earth-can .earth-trim{clip-path:none}
+.earth-void .earth-can:has(.earth-trim)::before,.earth-void .earth-can:has(.earth-trim)::after{display:none}
+.firstCollection .earth-can .orbitFilm,.earth-void .earth-can>img{mask-image:radial-gradient(ellipse 63% 66%,black 78%,transparent 100%)}
+.firstCollection .earth-can:has(img:is([src*="void-inside"],[src*="void-back"])) .orbitFilm{display:none}
+.firstCollection .earth-can:has(.playing)>img:is([src*="void-inside"],[src*="void-back"]){opacity:1}
+.firstCollection .earth-void:has(.earth-can img:is([src*="void-inside"],[src*="void-back"])) .motionToggle{visibility:hidden}
+.firstCollection .voidContents{font-size:13px;line-height:1.45;color:#c7c7c7;margin:0 0 12px}
+.firstCollection .earth-can .orbitFilm,.earth-void .earth-can>img[src*="new-wordmark-front"],.earth-void .earth-can>img[src*="void-back"]{mask-image:none;-webkit-mask-image:none}
